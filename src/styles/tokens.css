@@ -1,0 +1,57 @@
+:root {
+  /* Brand & semantic colors */
+  --color-accent: #5230d2;
+  --color-accent-strong: #5030cc;
+  --color-accent-hover: #4222b6;
+  --color-accent-focus: #3520ae;
+  --color-accent-soft: #f0ebff;
+  --color-accent-tint: #f6f3ff;
+  --color-accent-ink: #342178;
+
+  --color-ink: #161821;
+  --color-muted: #4e5564;
+  --color-muted-soft: #586474;
+  --color-surface: #ffffff;
+  --color-panel: #edf3ff;
+  --color-control-bg: #f7f9fc;
+  --color-border: #c9cfd9;
+  --color-border-card: #e1e6ed;
+  --color-border-divider: #ccd6e6;
+  --color-border-control: #dbe1e9;
+
+  --color-success: #007968;
+  --color-success-copy: #006e61;
+  --color-success-icon: #008474;
+  --color-danger: #a03f45;
+  --color-feedback-success: #205048;
+  --color-feedback-error: #9e2a2b;
+
+  /* Typography */
+  --font-sans: 'Bundle Sans', 'Segoe UI', Arial, sans-serif;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+
+  /* Layout & spacing */
+  --page-max-width: 1620px;
+  --page-stacked-max-width: 1180px;
+  --page-gutter: clamp(1rem, 3.4vw, 3.5rem);
+  --section-gap: clamp(1rem, 2vw, 2rem);
+
+  /* Breakpoint documentation tokens:
+   * - Mobile: <= 639px
+   * - Tablet / Intermediate stacked: 640px - 1199px (5-col card row >= 960px, 2-col review >= 768px)
+   * - Desktop split layout: >= 1200px
+   */
+
+  /* Compatibility aliases */
+  --accent: var(--color-accent);
+  --ink: var(--color-ink);
+  --muted: var(--color-muted);
+  --panel: var(--color-panel);
+  --border: var(--color-border);
+  --green: var(--color-success);
+}

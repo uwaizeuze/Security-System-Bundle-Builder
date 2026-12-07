@@ -1,0 +1,120 @@
+@import 'tailwindcss';
+@import './tokens.css';
+@import './builder.css';
+@import './review.css';
+
+@font-face {
+  font-family: 'Bundle Sans';
+  src: url('/assets/fonts/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--color-surface);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 0;
+}
+button,
+input {
+  font: inherit;
+}
+button:not(:disabled),
+label:has(input[type='radio']) {
+  cursor: pointer;
+}
+button {
+  color: inherit;
+}
+button:disabled {
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid var(--color-accent-focus);
+  outline-offset: 3px;
+}
+.bundle-page {
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: clamp(24px, 3.25vw, 60px) var(--page-gutter);
+}
+.bundle-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.92fr) minmax(350px, 1fr);
+  gap: var(--section-gap);
+  align-items: start;
+}
+.bundle-layout > * {
+  min-width: 0;
+}
+.page-heading,
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip-link:focus {
+  display: block;
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+  background: var(--color-surface);
+  color: var(--accent);
+  padding: 8px 14px;
+}
+@media (max-width: 1199px) {
+  .bundle-page {
+    max-width: var(--page-stacked-max-width);
+  }
+  .bundle-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+}
+@media (max-width: 639px) {
+  .bundle-page {
+    padding: 0 0 18px;
+  }
+  .page-heading {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 24px 16px 19px;
+    clip-path: none;
+    white-space: normal;
+    text-align: center;
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 720;
+    letter-spacing: -0.045em;
+  }
+  .bundle-layout {
+    gap: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

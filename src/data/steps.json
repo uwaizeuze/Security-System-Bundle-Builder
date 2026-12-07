@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cameras",
+    "title": "Choose your cameras",
+    "reviewTitle": "Cameras",
+    "order": 1,
+    "reviewOrder": 1
+  },
+  {
+    "id": "plan",
+    "title": "Choose your plan",
+    "reviewTitle": "Plan",
+    "order": 2,
+    "reviewOrder": 4
+  },
+  {
+    "id": "sensors",
+    "title": "Choose your sensors",
+    "reviewTitle": "Sensors",
+    "order": 3,
+    "reviewOrder": 2
+  },
+  {
+    "id": "accessories",
+    "title": "Add extra protection",
+    "reviewTitle": "Accessories",
+    "order": 4,
+    "reviewOrder": 3
+  }
+]

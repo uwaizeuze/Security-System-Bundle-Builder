@@ -1,0 +1,175 @@
+[
+  {
+    "id": "cam-v4",
+    "stepId": "cameras",
+    "category": "cameras",
+    "order": 1,
+    "name": "Wyze Cam v4",
+    "description": "The clearest Wyze Cam ever made.",
+    "details": "Keep an eye on the details with a compact indoor and outdoor camera. Choose a finish for each spot around your home.",
+    "image": "/assets/products/cam-v4-white.webp",
+    "price": 2798,
+    "compareAt": 3598,
+    "discountLabel": "Save 22%",
+    "variants": [
+      {
+        "id": "white",
+        "name": "White",
+        "color": "#ffffff",
+        "image": "/assets/products/cam-v4-white.webp"
+      },
+      {
+        "id": "gray",
+        "name": "Gray",
+        "color": "#757880",
+        "image": "/assets/products/cam-v4-gray.webp"
+      },
+      {
+        "id": "black",
+        "name": "Black",
+        "color": "#26272b",
+        "image": "/assets/products/cam-v4-black.webp"
+      }
+    ]
+  },
+  {
+    "id": "cam-pan-v3",
+    "stepId": "cameras",
+    "category": "cameras",
+    "order": 2,
+    "name": "Wyze Cam Pan v3",
+    "description": "360° pan and 180° tilt in one versatile camera.",
+    "details": "Pan around the room and tilt the camera to check high and low angles. Set it on a shelf or position it to watch an entryway.",
+    "image": "/assets/products/cam-pan-v3-white.webp",
+    "price": 2399,
+    "compareAt": 3899,
+    "discountLabel": "Save 38%",
+    "variants": [
+      {
+        "id": "white",
+        "name": "White",
+        "color": "#ffffff",
+        "image": "/assets/products/cam-pan-v3-white.webp"
+      },
+      {
+        "id": "black",
+        "name": "Black",
+        "color": "#26272b",
+        "image": "/assets/products/cam-pan-v3-black.webp"
+      }
+    ]
+  },
+  {
+    "id": "cam-floodlight-v2",
+    "stepId": "cameras",
+    "category": "cameras",
+    "order": 3,
+    "name": "Wyze Cam Floodlight v2",
+    "description": "2K floodlight camera with a 160° wide-angle view.",
+    "details": "Monitor a driveway or yard with a wide-angle camera and adjustable floodlights in a single wired fixture.",
+    "image": "/assets/products/cam-floodlight-v2-white.webp",
+    "price": 6998,
+    "compareAt": 8998,
+    "discountLabel": "Save 22%",
+    "variants": [
+      {
+        "id": "white",
+        "name": "White",
+        "color": "#ffffff",
+        "image": "/assets/products/cam-floodlight-v2-white.webp"
+      },
+      {
+        "id": "black",
+        "name": "Black",
+        "color": "#26272b",
+        "image": "/assets/products/cam-floodlight-v2-black.webp"
+      }
+    ]
+  },
+  {
+    "id": "duo-cam-doorbell",
+    "stepId": "cameras",
+    "category": "cameras",
+    "order": 4,
+    "name": "Wyze Duo Cam Doorbell",
+    "description": "Two cameras. Two views. Double the porch protection.",
+    "details": "See visitors at your door and packages on the ground with separate views from the two built-in cameras.",
+    "image": "/assets/products/duo-cam-doorbell.webp",
+    "price": 6998
+  },
+  {
+    "id": "battery-cam-pro",
+    "stepId": "cameras",
+    "category": "cameras",
+    "order": 5,
+    "name": "Wyze Battery Cam Pro",
+    "description": "Protect anywhere in 2.5K HDR. No power outlet required.",
+    "details": "Cover spots beyond the reach of a power cable with this battery-powered camera. Choose a finish to suit its location.",
+    "image": "/assets/products/battery-cam-pro-white.webp",
+    "price": 8998,
+    "variants": [
+      {
+        "id": "white",
+        "name": "White",
+        "color": "#ffffff",
+        "image": "/assets/products/battery-cam-pro-white.webp"
+      },
+      {
+        "id": "black",
+        "name": "Black",
+        "color": "#26272b",
+        "image": "/assets/products/battery-cam-pro-black.webp"
+      }
+    ]
+  },
+  {
+    "id": "cam-unlimited",
+    "stepId": "plan",
+    "category": "plan",
+    "order": 1,
+    "name": "Cam Unlimited",
+    "description": "One monthly plan for your Wyze cameras.",
+    "details": "Add a single monthly camera plan to your system. Your first month is included in the amount due today, with monthly billing thereafter.",
+    "image": "/assets/products/cam-unlimited.webp",
+    "price": 999,
+    "compareAt": 1299,
+    "maxQuantity": 1,
+    "interval": "month"
+  },
+  {
+    "id": "motion-sensor",
+    "stepId": "sensors",
+    "category": "sensors",
+    "order": 1,
+    "name": "Wyze Sense Motion Sensor",
+    "description": "Detect movement in the rooms that matter.",
+    "details": "Place a motion sensor in an entryway or shared space. A Wyze Sense Hub is included with your sensor selection.",
+    "image": "/assets/products/motion-sensor.webp",
+    "price": 2999
+  },
+  {
+    "id": "sense-hub",
+    "stepId": "sensors",
+    "category": "sensors",
+    "order": 2,
+    "name": "Wyze Sense Hub",
+    "description": "The required hub that connects your motion sensors.",
+    "details": "One hub connects the motion sensors in your system. It is automatically included when you choose a motion sensor.",
+    "image": "/assets/products/sense-hub.webp",
+    "price": 0,
+    "compareAt": 2992,
+    "maxQuantity": 1,
+    "includedWith": "motion-sensor"
+  },
+  {
+    "id": "microsd-card",
+    "stepId": "accessories",
+    "category": "accessories",
+    "order": 1,
+    "name": "Wyze MicroSD Card",
+    "description": "256GB of local storage for your camera.",
+    "details": "Add a 256GB microSD card to store camera recordings locally. Choose one card for each compatible camera you want to equip.",
+    "image": "/assets/products/microsd-card.webp",
+    "price": 2098
+  }
+]

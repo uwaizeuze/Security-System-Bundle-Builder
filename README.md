@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Security System Bundle Builder
 
 A data-driven, responsive React and TypeScript product configurator that lets shoppers build a customized home security system across four accordion steps with independent variant quantities, bidirectional review synchronization, integer-cent pricing calculations, and explicit `localStorage` persistence.
@@ -121,3 +122,7 @@ Changing a radio chip updates `activeVariants[productId]` without touching `sele
   - **WebKit**: 20 / 20 passed.
   - **Firefox**: Blocked locally on Windows 11 Insider build `10.0.26300` due to Playwright `firefox-1572` crashing during `browserContext.newPage()` (`RenderCompositorSWGL failed mapping default framebuffer`). Firefox remains enabled in `playwright.config.ts` and `.github/workflows/ci.yml` for standard CI runners (`windows-latest`).
 - **Known Limitations**: Checkout is a frontend prototype confirmation modal without payment gateway integration; direct Figma token extraction was unavailable without Figma authentication.
+=======
+# Security-System-Bundle-Builder
+A responsive security bundle builder built with React, TypeScript, Tailwind CSS, and Zustand, featuring multi-step product selection, independent variant quantities, real-time pricing, synchronized cart management, and persistent configurations.
+>>>>>>> 282a79c9f1ecac548b01d97058c9a9fd6ffd563d
